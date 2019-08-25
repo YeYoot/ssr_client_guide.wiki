@@ -4,7 +4,7 @@
 ## IOS
 https://github.com/YeYoot/ssr_client_guide/blob/master/doc/IOS.md
 
-## Android（待补充）
+## Android
 https://github.com/YeYoot/ssr_client_guide/blob/master/doc/Android.md
 
 ## Windows
