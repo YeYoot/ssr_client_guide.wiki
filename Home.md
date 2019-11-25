@@ -7,4 +7,4 @@ https://github.com/YeYoot/ssr_client_guide/wiki/V2ray%E5%AE%A2%E6%88%B7%E7%AB%AF
 
 ## ssr客户端使用教程
 
-https://github.com/YeYoot/ssr_client_guide/wiki/SSR客户端使用教程
+https://github.com/YeYoot/ssr_client_guide/wiki/SSR客户端使用说明
